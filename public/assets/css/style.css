@@ -1,0 +1,173 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');/*ambil font di google*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0; /*jarak kotak*/
+}
+
+body {
+    font-family: 'Inter', sans-serif; 
+    background-color: #c4e8dd; 
+    color: #333;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;/*lengkungan ujung*/ 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); 
+    border: none;
+}
+
+h2 {
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    padding-bottom: 15px;/*jarak garis*/
+    border-bottom: 2px solid #eee;
+    text-align: left;
+}
+
+
+form label {
+    display: block;
+    margin-top: 18px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #555555;
+}
+
+form input[type="text"],
+form input[type="date"],
+form select,
+form textarea,
+form input[type="file"],
+.search-box {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 6px;
+    border: 1.5px solid #e1e1e1;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    outline: none;
+}   
+
+form input:focus, .search-box:focus {
+    border-color: #333;
+    box-shadow: 0 0 0 3px rgba(0,0,0,0.05);
+}
+
+.inline {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+button[name="submit"] {
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #63ad98;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: transform 0.2s, background 0.3s;
+}
+
+button[name="submit"]:hover {
+    background-color: #6cd6b8;
+    transform: translateY(-2px); 
+}
+
+table {
+    width: 100%;
+    border-collapse: separate; 
+    margin-top: 15px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #63ad98 !important; 
+    color: white !important;
+    padding: 15px 10px;
+    font-size: 13px;
+    text-transform: uppercase;
+    border: 1px solid #ddd; 
+}
+
+/* Lengkung sudut kiri atas */
+th:first-child {
+  border-top-left-radius: 10px;
+}
+
+/* Lengkung sudut kanan atas */
+th:last-child {
+  border-top-right-radius: 10px;
+}
+
+td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #eee; 
+    text-align: center;
+    vertical-align: middle; 
+}
+
+
+
+
+.search-box {
+    width: 100% !important;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-box:focus {
+    border-color: #333;
+}
+
+
+
+.btn-edit, 
+.btn-delete {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    
+    width: 70px !important;
+    height: 32px !important;
+    
+    margin: 0 3px !important;
+    padding: 0 !important;
+    border-radius: 4px !important;
+    font-size: 12px !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+    border: none !important;
+    cursor: pointer !important;
+}
+
+
+a.btn-edit {
+    background-color: #ebc963 !important;
+    color: #fff !important;
+}
+
+
+button.btn-delete {
+    background-color: #ef5968 !important;
+    color: #fff !important;
+}
